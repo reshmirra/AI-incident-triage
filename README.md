@@ -68,12 +68,3 @@ AI should not automatically declare incidents or execute remediation without hum
 
 This project is intentionally human-in-the-loop.
 
-## Connect With Me
-- **Watch this video** : https://youtu.be/uCfRCH0kdoY
-- **YouTube**: [Subscribe to @learnwithdevopsengineer](https://www.youtube.com/@learnwithdevopsengineer)
-- **Project Video**: [Watch the AI Incident Triage Assistant demo](https://youtu.be/uCfRCH0kdoY)
-- **Newsletter**: [Subscribe to LearnWithDevOpsEngineer](https://learnwithdevopsengineer.beehiiv.com/)
-- **Topmate Sessions**:
-  - [Kubernetes Incident Handling](https://topmate.io/learnwithdevopsengineer/2039398)
-  - [1:1 Session](https://topmate.io/learnwithdevopsengineer/2039323)
-  - [CI/CD Pipeline Simulation Pack](https://topmate.io/learnwithdevopsengineer/2054727)
