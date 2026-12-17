@@ -1,3 +1,4 @@
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -56,16 +57,30 @@ Alert Summary:
 """
 
 
+# def ask_ollama(prompt: str) -> str:
+#   result = subprocess.run(
+#      ["ollama", "run", "mistral"],
+#       input=prompt,
+#       text=True,
+#       capture_output=True,
+#       check=True,
+#   )
+ #   return result.stdout """
+
 def ask_ollama(prompt: str) -> str:
+    if shutil.which("ollama") is None:
+        return "Ollama is not installed. Install it from https://ollama.com and run: ollama pull mistral\n"
+
     result = subprocess.run(
         ["ollama", "run", "mistral"],
         input=prompt,
         text=True,
         capture_output=True,
-        check=True,
+        check=False,
     )
+    if result.returncode != 0:
+        return f"Ollama returned an error:\n{result.stderr}\nTry: ollama pull mistral\n"
     return result.stdout
-
 
 def main() -> None:
     if not SUMMARY_FILE.exists():
